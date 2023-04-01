@@ -5,7 +5,7 @@
 </p>
 
 ### Index
-* Introduction 
+* [Introduction](https://github.com/birddevelper/MockiMouse/wiki/Introduction)
 * Getting Started
 * Server Configuration
 * Endpoints
