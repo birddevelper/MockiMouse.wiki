@@ -5,7 +5,7 @@
 
 ### Index
 * [Introduction](https://github.com/birddevelper/MockiMouse/wiki/Introduction)
-* Getting Started
+* [Getting Started](https://github.com/birddevelper/MockiMouse/wiki/Getting-Started)
 * Server Configuration
 * Endpoints
 * Scenarios
